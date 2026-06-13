@@ -1,0 +1,22 @@
+{
+  "weekday": {
+    "effort_level": "low",
+    "max_prep_minutes": 30,
+    "taste_direction": "comfort / quick / everyday meals"
+  },
+  "weekend": {
+    "effort_level": "medium-high",
+    "max_prep_minutes": 90,
+    "taste_direction": "exploratory / try new cuisines or elaborate dishes"
+  },
+  "festival": {
+    "effort_level": "high",
+    "max_prep_minutes": 120,
+    "taste_direction": "traditional / festive specials / sweets and rich dishes"
+  },
+  "occasion": {
+    "effort_level": "high",
+    "max_prep_minutes": 120,
+    "taste_direction": "impressive / celebratory / restaurant-quality at home"
+  }
+}
